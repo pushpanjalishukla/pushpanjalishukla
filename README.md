@@ -27,7 +27,6 @@ Three decisions I made while building them:
 
 ## Writing
 
-- [Product Journal](https://github.com/pushpanjalishukla/Product-Journal): one product decision for each month of 2026, from what I read
 - [Did the launch work? What I check in the first two weeks](https://www.pushpanjali.fun/writing/did-the-launch-work)
 - [What 60 crypto threads taught me about explaining hard products](https://www.pushpanjali.fun/writing/explaining-hard-products)
 - [How I launch a product when nobody is listening yet](https://www.pushpanjali.fun/writing/launching-with-no-audience)
