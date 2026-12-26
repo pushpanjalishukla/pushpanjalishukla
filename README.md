@@ -1,4 +1,4 @@
-# Pushpanjali Shukla
+# Pushpanjali-Shukla
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/headline-dark.svg">
