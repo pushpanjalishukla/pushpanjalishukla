@@ -1,29 +1,29 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/headline-dark.svg">
-  <img src="assets/headline-light.svg" width="100%" alt="I make new products easy to understand and easy to choose.">
+  <img src="assets/headline-light.svg" width="100%" alt="I find out what users need, then I build it.">
 </picture>
 
-I'm Pushpanjali, a product marketer for AI and Web3. I work on positioning, messaging and launches, and I build my own products too.
+I'm Pushpanjali, a product manager at [company]. I studied computer science, I research users and competitors, and I've built two AI products of my own for Indian users.
 
 [Website](https://www.pushpanjali.fun) · [LinkedIn](https://www.linkedin.com/in/pushpanjali-shukla-92a287226/) · [X](https://x.com/pushpanjalihere) · [Medium](https://medium.com/@pushpanjalishukla2003) · [Book a call](https://cal.id/pushpanjali-shukla)
 
 ## Products I've built
 
-**[Raay](https://raay.pushpanjali.fun)** reads app reviews in Hinglish, Hindi and English and says what to fix first. [Case study](https://www.pushpanjali.fun/work/raay) · [Code](https://github.com/pushpanjalishukla/Raay)
+**[Raay](https://raay.pushpanjali.fun)** helps teams at Indian apps decide what to fix first. It reads the latest reviews in 11 languages and ranks the problems, with the real reviews behind each one. [Case study](https://www.pushpanjali.fun/work/raay) · [Code](https://github.com/pushpanjalishukla/Raay)
 
-**[Niyam](https://niyam-three.vercel.app)** answers everyday questions about RBI's banking rules by quoting the exact rule. The app is private until RBI gives permission. [Code](https://github.com/pushpanjalishukla/Niyam)
+**[Niyam](https://niyam-three.vercel.app)** answers questions about RBI's banking rules by quoting the exact paragraph in force. The app is private until RBI gives permission. [Code](https://github.com/pushpanjalishukla/Niyam)
 
 ## How I think about a product
 
-Three decisions I changed my mind on while building Raay:
+Three decisions I made while building them:
 
-| | Before | After |
-| --- | --- | --- |
-| **Message** | ~~What are your users really saying, in Hinglish, Hindi and English?~~ | Your users already told you what to fix. |
-| **Proof** | ~~A made-up grocery app as the demo~~ | A real report on a real app, with the reviews behind every claim |
-| **Pricing** | ~~3 free reports a day~~ | 3 free reports in total, then plans from ₹2,999 a month |
+| | What I dropped | What I chose | Why |
+| --- | --- | --- | --- |
+| **Free plan** (Raay) | 3 reports a day | 3 reports in total | A small team could live on the daily limit and never have to decide |
+| **Demo** (Raay) | A made-up grocery app | A dated report on a real app | Invented data proves nothing |
+| **Search** (Niyam) | Keyword search alone | Keyword search plus two small open-source models | The right rule was in the top 5 results 86% of the time, up from 66%, on 35 test questions |
 
-[Read the full case study](https://www.pushpanjali.fun/work/raay)
+[Read the Raay case study](https://www.pushpanjali.fun/work/raay)
 
 ## Writing
 
