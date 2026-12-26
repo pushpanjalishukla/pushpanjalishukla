@@ -1,9 +1,11 @@
+# Pushpanjali Shukla
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/headline-dark.svg">
   <img src="assets/headline-light.svg" width="100%" alt="I find out what users need, then I build it.">
 </picture>
 
-I'm Pushpanjali, a product manager at [company]. I studied computer science, I research users and competitors, and I've built two AI products of my own for Indian users.
+I'm a product manager at [company]. I studied computer science, I research users and competitors, and I've built two AI products of my own for Indian users.
 
 [Website](https://www.pushpanjali.fun) · [LinkedIn](https://www.linkedin.com/in/pushpanjali-shukla-92a287226/) · [X](https://x.com/pushpanjalihere) · [Medium](https://medium.com/@pushpanjalishukla2003) · [Book a call](https://cal.id/pushpanjali-shukla)
 
