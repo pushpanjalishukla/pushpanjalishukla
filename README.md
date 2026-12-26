@@ -1,38 +1,17 @@
-<a href="https://www.pushpanjali.fun">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" width="100%" alt="Pushpanjali Shukla, product marketer for AI and Web3. I make new products easy to understand and easy to choose.">
-  </picture>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/headline-dark.svg">
+  <img src="assets/headline-light.svg" width="100%" alt="I make new products easy to understand and easy to choose.">
+</picture>
 
-<p>
-  <a href="https://cal.id/pushpanjali-shukla"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/book-a-call-dark.svg"><img src="assets/book-a-call-light.svg" height="36" alt="Book a call"></picture></a>
-  <a href="https://www.pushpanjali.fun"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/website-dark.svg"><img src="assets/website-light.svg" height="36" alt="Website"></picture></a>
-  <a href="https://www.linkedin.com/in/pushpanjali-shukla-92a287226/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" height="36" alt="LinkedIn"></picture></a>
-  <a href="https://x.com/pushpanjalihere"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/x-dark.svg"><img src="assets/x-light.svg" height="36" alt="X"></picture></a>
-  <a href="https://medium.com/@pushpanjalishukla2003"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/medium-dark.svg"><img src="assets/medium-light.svg" height="36" alt="Medium"></picture></a>
-</p>
+I'm Pushpanjali, a product marketer for AI and Web3. I work on positioning, messaging and launches, and I build my own products too.
 
-I work on positioning, messaging, launches and customer research. I have a computer science degree, so I also build: I took my own product, **Raay**, from an idea to a live site with paid plans, including the audience, the message and the pricing.
+[Website](https://www.pushpanjali.fun) · [LinkedIn](https://www.linkedin.com/in/pushpanjali-shukla-92a287226/) · [X](https://x.com/pushpanjalihere) · [Medium](https://medium.com/@pushpanjalishukla2003) · [Book a call](https://cal.id/pushpanjali-shukla)
 
 ## Products I've built
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://raay.pushpanjali.fun"><img src="assets/raay.jpg" alt="Raay home page: Your users already told you what to fix"></a>
-      <h3>Raay</h3>
-      <p>App teams get a flood of reviews and no clear next step. Raay reads them in Hinglish, Hindi and English and says what to fix first.</p>
-      <p><a href="https://raay.pushpanjali.fun">Live site</a> · <a href="https://www.pushpanjali.fun/work/raay">Case study</a> · <a href="https://github.com/pushpanjalishukla/Raay">Code</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://niyam-three.vercel.app"><img src="assets/niyam.jpg" alt="Niyam project page: Ask the RBI rulebook"></a>
-      <h3>Niyam</h3>
-      <p>RBI's rules for banks are public, but hard to search and harder to read. Niyam takes everyday questions and quotes the exact rule. The app is private until RBI allows its text to be reused.</p>
-      <p><a href="https://niyam-three.vercel.app">Project page</a> · <a href="https://github.com/pushpanjalishukla/Niyam">Code</a></p>
-    </td>
-  </tr>
-</table>
+**[Raay](https://raay.pushpanjali.fun)** reads app reviews in Hinglish, Hindi and English and says what to fix first. [Case study](https://www.pushpanjali.fun/work/raay) · [Code](https://github.com/pushpanjalishukla/Raay)
+
+**[Niyam](https://niyam-three.vercel.app)** answers everyday questions about RBI's banking rules by quoting the exact rule. The app is private until RBI gives permission. [Code](https://github.com/pushpanjalishukla/Niyam)
 
 ## How I think about a product
 
