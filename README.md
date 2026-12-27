@@ -5,7 +5,7 @@
   <img src="assets/headline-light.svg" width="100%" alt="I find out what users need, then I build it.">
 </picture>
 
-I'm a product manager at [company]. I studied computer science, I research users and competitors, and I've built two AI products of my own for Indian users.
+I'm an AI product manager. I studied computer science, I research users and competitors, and I've built two AI products of my own for Indian users.
 
 [Website](https://www.pushpanjali.fun) · [LinkedIn](https://www.linkedin.com/in/pushpanjali-shukla-92a287226/) · [X](https://x.com/pushpanjalihere) · [Medium](https://medium.com/@pushpanjalishukla2003) · [Book a call](https://cal.id/pushpanjali-shukla)
 
@@ -37,7 +37,7 @@ Three decisions I made while building them:
 
 | Company | Role | When |
 | --- | --- | --- |
-| **[company]** | Product Manager | Jun 2026 to now |
+| **Supermission** | Product Manager | Jun to Oct 2026 |
 | **HeimLabs** | Product Marketing | Nov 2025 to Jan 2026 |
 | **Jaro Education** | Business Development Manager | Jun to Aug 2025 |
 | **ScribbleDAO** | Core Contributor (freelance) | Jan to May 2025 |
